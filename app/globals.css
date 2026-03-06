@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+}
+
+.bg-deep-ocean {
+  background: linear-gradient(155deg, #07213f, #0f3f79 45%, #145fb8);
+}
+
+button {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+}
+
+@keyframes firework {
+  0%, 100% {
+    opacity: 0;
+    transform: scale(0);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+}
+
+@keyframes fierce-bounce {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+  }
+  25% {
+    transform: translateY(-25px) scale(1.1) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(0) scale(0.95) rotate(0deg);
+  }
+  75% {
+    transform: translateY(-15px) scale(1.05) rotate(5deg);
+  }
+}
+
+@keyframes pulse-size {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.3);
+  }
+}
