@@ -1,5 +1,7 @@
 # Flappy Bird Saint Louis Edition
 
+**Play it live: [flapstl.vercel.app](https://flapstl.vercel.app/)**
+
 A custom Flappy Bird clone built from scratch with a Saint Louis twist. Built with Next.js, React, and the HTML5 Canvas API — no game engine, no dependencies beyond the web framework.
 
 ---
